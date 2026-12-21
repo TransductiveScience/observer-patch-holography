@@ -1,0 +1,38 @@
+[
+  {
+    "id": "OPH-01",
+    "question": "Does closure entail physical realization?",
+    "status": "unverified",
+    "evidence": []
+  },
+  {
+    "id": "OPH-02",
+    "question": "Which records identify shared geometry?",
+    "status": "unverified",
+    "evidence": []
+  },
+  {
+    "id": "OPH-03",
+    "question": "Which quantum structures are supplied?",
+    "status": "unverified",
+    "evidence": []
+  },
+  {
+    "id": "OPH-04",
+    "question": "Does confluence establish observable history equivalence?",
+    "status": "unverified",
+    "evidence": []
+  },
+  {
+    "id": "OPH-05",
+    "question": "Which cosmological parameters are independently fixed?",
+    "status": "unverified",
+    "evidence": []
+  },
+  {
+    "id": "OPH-06",
+    "question": "Can classical alternatives reproduce the records?",
+    "status": "unverified",
+    "evidence": []
+  }
+]
